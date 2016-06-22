@@ -1,1 +1,2 @@
-Welcome to the IdcAMS wiki!
+1. 项目简介
+2. 环境部署
